@@ -1,0 +1,9 @@
+# partial fills: one resting ask, multiple small takers
+register BTCBRL BTC BRL
+credit maker BTC 10
+credit taker BRL 1000000
+place sell BTCBRL 1.0 500000 maker
+place buy BTCBRL 0.3 500000 taker
+place buy BTCBRL 0.3 500000 taker
+book BTCBRL
+orders maker

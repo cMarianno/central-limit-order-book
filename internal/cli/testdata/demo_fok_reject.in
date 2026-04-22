@@ -1,0 +1,8 @@
+# FOK: insufficient liquidity is a clean reject — no trade, no reserve
+register BTCBRL BTC BRL
+credit maker BTC 0.5
+credit taker BRL 1000000
+place sell BTCBRL 0.5 500000 maker
+place buy BTCBRL 1.0 500000 taker --fok
+book BTCBRL
+balance taker

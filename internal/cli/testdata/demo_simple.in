@@ -1,0 +1,12 @@
+# end-to-end demo: register, fund two accounts, cross a single order
+register BTCBRL BTC BRL
+credit acc-A BRL 1000000
+credit acc-B BTC 10
+# acc-A posts a bid
+place buy BTCBRL 1.0 500000 acc-A
+# acc-B crosses partially at a better price
+place sell BTCBRL 0.6 499000 acc-B
+book BTCBRL
+balance acc-A
+balance acc-B
+trades BTCBRL

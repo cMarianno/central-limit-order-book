@@ -1,0 +1,9 @@
+# price improvement: buyer's limit is 520k but ask rests at 500k
+register BTCBRL BTC BRL
+credit seller BTC 1
+credit buyer BRL 1000000
+place sell BTCBRL 1.0 500000 seller
+place buy BTCBRL 1.0 520000 buyer
+balance seller
+balance buyer
+trades BTCBRL

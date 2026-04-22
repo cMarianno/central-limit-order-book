@@ -1,0 +1,8 @@
+# cancel flow: place, inspect, cancel, confirm released balance
+register BTCBRL BTC BRL
+credit acc-A BRL 500000
+place buy BTCBRL 1.0 500000 acc-A
+balance acc-A
+cancel ord-1
+balance acc-A
+book BTCBRL

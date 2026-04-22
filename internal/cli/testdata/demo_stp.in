@@ -1,0 +1,8 @@
+# self-trade prevention: same account on both sides never trades
+register BTCBRL BTC BRL
+credit alice BRL 1000000
+credit alice BTC 10
+place sell BTCBRL 1.0 500000 alice
+place buy BTCBRL 1.0 500000 alice
+book BTCBRL
+trades BTCBRL

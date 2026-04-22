@@ -1,0 +1,8 @@
+# IOC: matches what it can, the rest is canceled (not rested)
+register BTCBRL BTC BRL
+credit maker BTC 1
+credit taker BRL 1000000
+place sell BTCBRL 0.5 500000 maker
+place buy BTCBRL 1.0 500000 taker --ioc
+book BTCBRL
+balance taker

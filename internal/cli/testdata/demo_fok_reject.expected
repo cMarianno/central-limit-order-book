@@ -1,0 +1,12 @@
+OK registered BTCBRL (BTC/BRL)
+OK credited 0.50000000 BTC to maker
+OK credited 1000000.00000000 BRL to taker
+OK order=ord-1 status=new remaining=0.50000000
+BTCBRL
+  BIDS:
+    <empty>
+  ASKS:
+    500000.00000000  0.50000000  (1 order)
+account=taker
+  BRL  total=1000000.00000000 available=1000000.00000000 reserved=0.00000000
+ERR: engine: insufficient liquidity

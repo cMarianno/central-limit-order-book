@@ -1,0 +1,19 @@
+OK registered BTCBRL (BTC/BRL)
+OK credited 1000000.00000000 BRL to acc-A
+OK credited 10.00000000 BTC to acc-B
+OK order=ord-1 status=new remaining=1.00000000
+OK order=ord-2 status=filled remaining=0.00000000
+  trade=trade-1 price=500000.00000000 qty=0.60000000 maker=ord-1 taker=ord-2
+BTCBRL
+  BIDS:
+    500000.00000000  0.40000000  (1 order)
+  ASKS:
+    <empty>
+account=acc-A
+  BRL  total=700000.00000000 available=500000.00000000 reserved=200000.00000000
+  BTC  total=0.60000000 available=0.60000000 reserved=0.00000000
+account=acc-B
+  BRL  total=300000.00000000 available=300000.00000000 reserved=0.00000000
+  BTC  total=9.40000000 available=9.40000000 reserved=0.00000000
+symbol=BTCBRL trades=1
+  trade-1  price=500000.00000000  qty=0.60000000  maker=ord-1  taker=ord-2  taker_side=sell

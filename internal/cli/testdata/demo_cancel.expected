@@ -1,0 +1,13 @@
+OK registered BTCBRL (BTC/BRL)
+OK credited 500000.00000000 BRL to acc-A
+OK order=ord-1 status=new remaining=1.00000000
+account=acc-A
+  BRL  total=500000.00000000 available=0.00000000 reserved=500000.00000000
+OK order=ord-1 status=canceled released=500000.00000000 BRL
+account=acc-A
+  BRL  total=500000.00000000 available=500000.00000000 reserved=0.00000000
+BTCBRL
+  BIDS:
+    <empty>
+  ASKS:
+    <empty>

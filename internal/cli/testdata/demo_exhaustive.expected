@@ -1,0 +1,39 @@
+Commands:
+  help                                         show this help
+  quit | exit                                  leave the REPL
+  register <symbol> <base> <quote>             register an instrument
+  credit <account> <asset> <amount>            top up available balance
+  debit <account> <asset> <amount>             withdraw from available
+  place <buy|sell> <symbol> <qty> <price> <account> [--ioc|--fok]
+                                                submit a limit order
+  cancel <order_id>                            cancel a resting order
+  book <symbol> [depth=10]                     print book snapshot
+  balance <account>                            print all balances
+  orders <account>                             list resting orders
+  trades <symbol> [limit=20]                   print trade tape
+  history <account> [limit=20]                 print account trade history
+OK registered BTCBRL (BTC/BRL)
+OK registered ETHBRL (ETH/BRL)
+OK credited 1000000.00000000 BRL to buyer
+OK credited 5.00000000 BTC to seller
+OK credited 10.00000000 ETH to seller
+OK order=ord-1 status=new remaining=1.00000000
+OK order=ord-2 status=filled remaining=0.00000000
+  trade=trade-1 price=500000.00000000 qty=1.00000000 maker=ord-1 taker=ord-2
+account=seller orders=0
+account=buyer trades=1
+  trade-1  BTCBRL  buy  price=500000.00000000  qty=1.00000000  role=taker
+account=seller trades=1
+  trade-1  BTCBRL  buy  price=500000.00000000  qty=1.00000000  role=maker
+symbol=BTCBRL trades=1
+  trade-1  price=500000.00000000  qty=1.00000000  maker=ord-1  taker=ord-2  taker_side=buy
+OK debited 100.00000000 BRL from buyer
+account=buyer
+  BRL  total=499900.00000000 available=499900.00000000 reserved=0.00000000
+  BTC  total=1.00000000 available=1.00000000 reserved=0.00000000
+ETHBRL
+  BIDS:
+    <empty>
+  ASKS:
+    <empty>
+bye

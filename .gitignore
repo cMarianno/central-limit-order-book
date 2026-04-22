@@ -1,0 +1,43 @@
+# Personal / local-only notes
+NOTES.local.md
+scratch/
+.scratch/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.nvimlog
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/bin/
+/dist/
+/build/
+coverage.out
+coverage.html
+cpu.prof
+mem.prof
+*.prof
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Dependency dirs (Go modules are vendored explicitly only when needed)
+/vendor/

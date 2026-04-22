@@ -1,0 +1,17 @@
+# exercises most remaining verbs for coverage: history, debit, help, orders, multiple instruments
+help
+register BTCBRL BTC BRL
+register ETHBRL ETH BRL
+credit buyer BRL 1000000
+credit seller BTC 5
+credit seller ETH 10
+place sell BTCBRL 1.0 500000 seller
+place buy BTCBRL 1.0 510000 buyer
+orders seller
+history buyer
+history seller 5
+trades BTCBRL 5
+debit buyer BRL 100
+balance buyer
+book ETHBRL 3
+quit

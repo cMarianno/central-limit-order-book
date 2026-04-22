@@ -1,0 +1,12 @@
+# error paths: unknown command, bad args, missing instrument, bad amount
+bogus
+register BTCBRL
+credit
+place buy BTCBRL abc 100 acc-A
+place buy UNKNOWN 1 1 acc-A
+book UNKNOWN
+balance
+cancel nosuch
+orders
+trades
+history

@@ -1,0 +1,11 @@
+OK registered BTCBRL (BTC/BRL)
+OK credited 1000000.00000000 BRL to alice
+OK credited 10.00000000 BTC to alice
+OK order=ord-1 status=new remaining=1.00000000
+OK order=ord-2 status=canceled remaining=1.00000000
+BTCBRL
+  BIDS:
+    <empty>
+  ASKS:
+    500000.00000000  1.00000000  (1 order)
+symbol=BTCBRL trades=0

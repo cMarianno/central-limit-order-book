@@ -1,0 +1,11 @@
+ERR: unknown command "bogus" (try 'help')
+ERR: usage: register <symbol> <base> <quote>
+ERR: usage: credit <account> <asset> <amount>
+ERR: qty: money: invalid amount syntax: non-digit in integer part
+ERR: engine: instrument not found: UNKNOWN
+ERR: engine: instrument not found: UNKNOWN
+ERR: usage: balance <account>
+ERR: engine: order not found: id=nosuch
+ERR: usage: orders <account>
+ERR: usage: trades <symbol> [limit]
+ERR: usage: history <account> [limit]
